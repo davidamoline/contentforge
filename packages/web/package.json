@@ -1,0 +1,39 @@
+{
+  "name": "@contentforge/web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ContentForge web application",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@auth/drizzle-adapter": "^1.7.4",
+    "@contentforge/core": "*",
+    "@tailwindcss/postcss": "^4.0.0",
+    "better-sqlite3": "^11.8.1",
+    "drizzle-orm": "^0.38.4",
+    "lucide-react": "^0.469.0",
+    "nanoid": "^5.0.9",
+    "next": "^15.1.0",
+    "next-auth": "^5.0.0-beta.25",
+    "react": "^19.0.0",
+    "react-colorful": "^5.6.1",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^9.0.3",
+    "sharp": "^0.34.5",
+    "sonner": "^1.7.4",
+    "tailwindcss": "^4.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "drizzle-kit": "^0.30.4",
+    "typescript": "^5.7.3"
+  }
+}

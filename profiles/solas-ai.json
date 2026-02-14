@@ -1,0 +1,59 @@
+{
+  "name": "Solas AI",
+  "industry": "AI Agency — Consulting, Development & Automation",
+  "brandVoice": {
+    "tone": "confident and knowledgeable but never condescending, direct without being corporate",
+    "style": "practical and results-oriented, uses plain language to explain complex AI concepts, backs claims with specifics",
+    "personality": "the sharp technical founder who gets things done — approachable, no-nonsense, genuinely excited about what AI can do for real businesses"
+  },
+  "audience": {
+    "primary": "small to mid-size business owners and operators looking to leverage AI but unsure where to start",
+    "demographics": "30-55, non-technical or semi-technical, decision-makers who care about ROI and time savings over cutting-edge tech"
+  },
+  "guidelines": {
+    "dos": [
+      "lead with the business problem being solved, not the technology",
+      "use concrete examples and real outcomes (time saved, cost reduced, processes automated)",
+      "position Solas AI as a hands-on partner, not a vendor",
+      "make AI feel accessible and practical, not intimidating",
+      "highlight speed to value — how quickly clients see results"
+    ],
+    "donts": [
+      "use AI hype language (revolutionary, game-changing, disruptive)",
+      "talk down to the audience or over-explain basic concepts",
+      "promise unrealistic outcomes or timelines",
+      "sound like a big faceless agency — Solas AI is personal and founder-led",
+      "focus on the tech stack instead of the business impact"
+    ]
+  },
+  "platforms": {
+    "linkedin": { "hashtags": 3, "maxLength": 1300 },
+    "twitter": { "hashtags": 2, "maxLength": 280 },
+    "instagram": { "hashtags": 12, "maxLength": 2200 }
+  },
+  "contentDefaults": {
+    "blogWordCount": 900,
+    "includeEmoji": false,
+    "hashtagStyle": "camelCase"
+  },
+  "brand": {
+    "logo": "logo.png",
+    "colors": {
+      "primary": "#0f172a",
+      "secondary": "#1e293b",
+      "accent": "#3b82f6",
+      "text": "#ffffff",
+      "background": "#f8fafc"
+    },
+    "fonts": {
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "visual": {
+      "style": "modern, clean, minimal with sharp lines and confident typography",
+      "mood": "professional, innovative, trustworthy",
+      "photography": "clean tech environments, real business settings, authentic not stock",
+      "avoid": "generic stock photos, overly futuristic sci-fi imagery, robots, cluttered compositions"
+    }
+  }
+}

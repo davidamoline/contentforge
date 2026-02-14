@@ -1,0 +1,15 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: packages/web/Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - contentforge-data:/app/data
+    env_file:
+      - packages/web/.env.local
+    restart: unless-stopped
+
+volumes:
+  contentforge-data:

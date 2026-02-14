@@ -1,0 +1,29 @@
+{
+  "name": "@contentforge/core",
+  "version": "2.0.0",
+  "description": "ContentForge engine — content generation, media, and formatting",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./*": "./dist/*.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@fontsource/inter": "^5.1.1",
+    "@google/generative-ai": "^0.21.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "dotenv": "^16.4.7",
+    "marked": "^15.0.6",
+    "openai": "^4.82.0",
+    "satori": "^0.12.1",
+    "sharp": "^0.33.5",
+    "zod": "^3.24.2"
+  },
+  "license": "MIT"
+}

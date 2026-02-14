@@ -1,0 +1,48 @@
+{
+  "name": "Default",
+  "industry": "General Business",
+  "brandVoice": {
+    "tone": "professional yet approachable",
+    "style": "clear, concise, jargon-free",
+    "personality": "knowledgeable helper"
+  },
+  "audience": {
+    "primary": "small business owners and decision-makers",
+    "demographics": "25-55, mixed technical background"
+  },
+  "guidelines": {
+    "dos": [
+      "use actionable language",
+      "include specific examples",
+      "end with a clear CTA"
+    ],
+    "donts": [
+      "use excessive jargon",
+      "make unsubstantiated claims",
+      "be overly salesy"
+    ]
+  },
+  "platforms": {
+    "linkedin": { "hashtags": 3, "maxLength": 1300 },
+    "twitter": { "hashtags": 2, "maxLength": 280 },
+    "instagram": { "hashtags": 15, "maxLength": 2200 }
+  },
+  "contentDefaults": {
+    "blogWordCount": 800,
+    "includeEmoji": false,
+    "hashtagStyle": "camelCase"
+  },
+  "brand": {
+    "colors": {
+      "primary": "#1a1a2e",
+      "secondary": "#16213e",
+      "accent": "#e94560",
+      "text": "#ffffff",
+      "background": "#f5f5f5"
+    },
+    "visual": {
+      "style": "modern and clean",
+      "mood": "professional"
+    }
+  }
+}

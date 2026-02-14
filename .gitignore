@@ -1,0 +1,11 @@
+node_modules/
+dist/
+output/
+output-v2/
+fonts/
+.env
+.env.local
+*.tsbuildinfo
+data/
+.next/
+package-lock.json

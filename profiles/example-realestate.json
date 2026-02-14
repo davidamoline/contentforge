@@ -1,0 +1,57 @@
+{
+  "name": "Lakeside Realty",
+  "industry": "Residential Real Estate",
+  "brandVoice": {
+    "tone": "warm, personal, and trustworthy",
+    "style": "conversational with local expertise, uses neighborhood-specific language",
+    "personality": "your knowledgeable neighbor who happens to be a real estate expert"
+  },
+  "audience": {
+    "primary": "first-time homebuyers and families looking to relocate",
+    "demographics": "28-45, middle to upper-middle income, values community and schools"
+  },
+  "guidelines": {
+    "dos": [
+      "mention specific neighborhoods and local landmarks",
+      "include market data and pricing context",
+      "share practical tips for the buying/selling process",
+      "highlight community features like schools, parks, and restaurants"
+    ],
+    "donts": [
+      "use pushy sales language or urgency tactics",
+      "make guarantees about property values",
+      "ignore the emotional aspect of buying a home",
+      "use overly technical real estate jargon without explanation"
+    ]
+  },
+  "platforms": {
+    "linkedin": { "hashtags": 3, "maxLength": 1300 },
+    "twitter": { "hashtags": 3, "maxLength": 280 },
+    "instagram": { "hashtags": 20, "maxLength": 2200 }
+  },
+  "contentDefaults": {
+    "blogWordCount": 1000,
+    "includeEmoji": true,
+    "hashtagStyle": "camelCase"
+  },
+  "brand": {
+    "logo": "logo.png",
+    "colors": {
+      "primary": "#2d4a3e",
+      "secondary": "#5a7d6b",
+      "accent": "#c4873b",
+      "text": "#ffffff",
+      "background": "#faf7f2"
+    },
+    "fonts": {
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "visual": {
+      "style": "warm and welcoming with natural tones, clean layouts with organic touches",
+      "mood": "inviting, trustworthy, community-focused",
+      "photography": "beautiful homes, friendly neighborhoods, families in natural settings",
+      "avoid": "cold corporate imagery, empty rooms, overly staged photos"
+    }
+  }
+}

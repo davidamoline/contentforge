@@ -1,0 +1,25 @@
+{
+  "name": "contentforge",
+  "version": "2.0.0",
+  "private": true,
+  "description": "AI-powered content pipeline — CLI + web app",
+  "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "npm run dev -w @contentforge/web",
+    "dev:cli": "npm run dev -w @contentforge/cli",
+    "build": "npm run build -w @contentforge/core && npm run build -w @contentforge/cli && npm run build -w @contentforge/web",
+    "build:core": "npm run build -w @contentforge/core",
+    "build:web": "npm run build -w @contentforge/web",
+    "test": "npm run test -w @contentforge/core"
+  },
+  "keywords": ["ai", "content", "marketing", "automation", "agent"],
+  "author": "Solas AI",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

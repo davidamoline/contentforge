@@ -1,0 +1,57 @@
+{
+  "name": "CloudMetrics Pro",
+  "industry": "B2B SaaS — Developer Tools & Analytics",
+  "brandVoice": {
+    "tone": "technical yet accessible, confident without being arrogant",
+    "style": "data-driven, uses concrete metrics and benchmarks, prefers showing over telling",
+    "personality": "the senior engineer friend who explains complex things simply"
+  },
+  "audience": {
+    "primary": "CTOs, engineering managers, and senior developers at mid-size companies",
+    "demographics": "30-50, highly technical, values efficiency and measurable outcomes"
+  },
+  "guidelines": {
+    "dos": [
+      "include specific metrics, benchmarks, and data points",
+      "reference real industry challenges and pain points",
+      "use code examples or technical analogies when relevant",
+      "highlight ROI and time-to-value"
+    ],
+    "donts": [
+      "dumb down technical concepts unnecessarily",
+      "use marketing buzzwords like 'revolutionary' or 'game-changing'",
+      "make claims without backing them up with data",
+      "ignore the developer experience angle"
+    ]
+  },
+  "platforms": {
+    "linkedin": { "hashtags": 3, "maxLength": 1300 },
+    "twitter": { "hashtags": 2, "maxLength": 280 },
+    "instagram": { "hashtags": 10, "maxLength": 2200 }
+  },
+  "contentDefaults": {
+    "blogWordCount": 1200,
+    "includeEmoji": false,
+    "hashtagStyle": "lowercase"
+  },
+  "brand": {
+    "logo": "logo.png",
+    "colors": {
+      "primary": "#0f0f1a",
+      "secondary": "#1a1a33",
+      "accent": "#6c5ce7",
+      "text": "#e0e0ff",
+      "background": "#121220"
+    },
+    "fonts": {
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "visual": {
+      "style": "dark mode aesthetic, clean data visualizations, developer-friendly",
+      "mood": "technical, cutting-edge, trustworthy",
+      "photography": "abstract data patterns, clean dashboards, developer workspaces",
+      "avoid": "generic stock photos, overly corporate imagery, cluttered charts"
+    }
+  }
+}
